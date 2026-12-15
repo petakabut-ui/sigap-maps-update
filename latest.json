@@ -1,13 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apk": "https://github.com/petakabut-ui/sigap-maps-update/raw/main/SIGAP-Maps.apk",
   "catatan": [
-    "Nama baru: SIGAP Maps, dengan logo dan tampilan baru",
-    "Peta bebas: tandai titik di mana saja tanpa peta PDF",
-    "Impor dan ekspor KMZ, KML, SHP, GPX, CSV, GeoJSON",
-    "Ubah posisi titik dan bentuk persil, folder kerja, label di peta",
-    "Cek pembaruan otomatis"
+    "Tandai titik dengan bebas: pilih dari 38 simbol dan 12 warna",
+    "Tulis sendiri jenis titik dan isian tambahannya",
+    "Aplikasi mengingat jenis titik yang pernah kamu pakai",
+    "File KMZ membawa ikon simbol, tampil sama di Google Earth dan QGIS"
   ],
   "wajib": false,
   "minVersionCode": 0
