@@ -1,0 +1,14 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "https://github.com/petakabut-ui/sigap-maps-update/raw/main/SIGAP-Maps.apk",
+  "catatan": [
+    "Nama baru: SIGAP Maps, dengan logo dan tampilan baru",
+    "Peta bebas: tandai titik di mana saja tanpa peta PDF",
+    "Impor dan ekspor KMZ, KML, SHP, GPX, CSV, GeoJSON",
+    "Ubah posisi titik dan bentuk persil, folder kerja, label di peta",
+    "Cek pembaruan otomatis"
+  ],
+  "wajib": false,
+  "minVersionCode": 0
+}
