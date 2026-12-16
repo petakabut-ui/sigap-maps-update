@@ -1,12 +1,14 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4 Beta",
+  "versionCode": 6,
+  "versionName": "0.5 Beta",
   "apk": "https://github.com/petakabut-ui/sigap-maps-update/raw/main/SIGAP-Maps.apk",
   "catatan": [
-    "Tandai titik dengan bebas: pilih dari 38 simbol dan 12 warna",
-    "Tulis sendiri jenis titik dan isian tambahannya",
-    "Aplikasi mengingat jenis titik yang pernah kamu pakai",
-    "File KMZ membawa ikon simbol, tampil sama di Google Earth dan QGIS"
+    "Cadangan lengkap satu file .sigap: peta, data, foto, dan batas blok. Bisa dipulihkan di HP baru",
+    "Paket data untuk tim: kirim ke rekan, langsung digabung di HP-nya",
+    "Sensus pokok cepat per baris dengan rekap per blok",
+    "Peringatan getar saat pindah blok atau masuk/keluar area",
+    "Lisensi menampilkan paket dan masa berlaku",
+    "Panduan pengaturan baterai supaya rekam jalur tidak terputus"
   ],
   "wajib": false,
   "minVersionCode": 0
