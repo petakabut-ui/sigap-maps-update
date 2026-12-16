@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "0.6 Beta",
+  "versionCode": 8,
+  "versionName": "0.6.1 Beta",
   "apk": "https://github.com/petakabut-ui/sigap-maps-update/raw/main/SIGAP-Maps.apk",
   "catatan": [
     "Tandai titik, ukur, dan buat persil memakai tanda silang di tengah layar, seperti Avenza",
-    "Ketukan jari di peta tidak lagi menambah titik, jadi tidak ada titik nyasar",
+    "Ketukan jari di peta tidak lagi menambah titik",
     "Garis bantu dan jarak dari titik terakhir ke tanda silang",
-    "Skala peta pindah ke kiri atas supaya tidak tertutup"
+    "Pembaruan dicek setiap aplikasi dibuka, jadi versi baru lebih cepat sampai"
   ],
   "wajib": false,
   "minVersionCode": 0
