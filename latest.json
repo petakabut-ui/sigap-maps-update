@@ -1,13 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "0.7 Beta",
+  "versionCode": 10,
+  "versionName": "0.7.1 Beta",
   "apk": "https://github.com/petakabut-ui/sigap-maps-update/raw/main/SIGAP-Maps.apk",
   "catatan": [
     "Mode gelap: Menu → Tampilan",
     "Ukur: pilih Panjang atau Luas (poligon)",
     "Atur warna, model garis, ketebalan, dan isi poligon lewat tombol Gaya",
     "Titik boleh disimpan tanpa nama",
-    "Kotak akurasi di kanan atas dihapus, tampilan peta lebih lega"
+    "Pembaruan dicek setiap aplikasi dibuka dan tampil di beranda"
   ],
   "wajib": false,
   "minVersionCode": 0
