@@ -1,14 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "0.5 Beta",
+  "versionCode": 7,
+  "versionName": "0.6 Beta",
   "apk": "https://github.com/petakabut-ui/sigap-maps-update/raw/main/SIGAP-Maps.apk",
   "catatan": [
-    "Cadangan lengkap satu file .sigap: peta, data, foto, dan batas blok. Bisa dipulihkan di HP baru",
-    "Paket data untuk tim: kirim ke rekan, langsung digabung di HP-nya",
-    "Sensus pokok cepat per baris dengan rekap per blok",
-    "Peringatan getar saat pindah blok atau masuk/keluar area",
-    "Lisensi menampilkan paket dan masa berlaku",
-    "Panduan pengaturan baterai supaya rekam jalur tidak terputus"
+    "Tandai titik, ukur, dan buat persil memakai tanda silang di tengah layar, seperti Avenza",
+    "Ketukan jari di peta tidak lagi menambah titik, jadi tidak ada titik nyasar",
+    "Garis bantu dan jarak dari titik terakhir ke tanda silang",
+    "Skala peta pindah ke kiri atas supaya tidak tertutup"
   ],
   "wajib": false,
   "minVersionCode": 0
