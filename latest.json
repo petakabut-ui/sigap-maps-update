@@ -1,12 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "0.6.1 Beta",
+  "versionCode": 9,
+  "versionName": "0.7 Beta",
   "apk": "https://github.com/petakabut-ui/sigap-maps-update/raw/main/SIGAP-Maps.apk",
   "catatan": [
-    "Tandai titik, ukur, dan buat persil memakai tanda silang di tengah layar, seperti Avenza",
-    "Ketukan jari di peta tidak lagi menambah titik",
-    "Garis bantu dan jarak dari titik terakhir ke tanda silang",
-    "Pembaruan dicek setiap aplikasi dibuka, jadi versi baru lebih cepat sampai"
+    "Mode gelap: Menu → Tampilan",
+    "Ukur: pilih Panjang atau Luas (poligon)",
+    "Atur warna, model garis, ketebalan, dan isi poligon lewat tombol Gaya",
+    "Titik boleh disimpan tanpa nama",
+    "Kotak akurasi di kanan atas dihapus, tampilan peta lebih lega"
   ],
   "wajib": false,
   "minVersionCode": 0
