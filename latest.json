@@ -1,14 +1,17 @@
 {
-  "versionCode": 10,
-  "versionName": "0.7.1 Beta",
+  "versionCode": 11,
+  "versionName": "0.8 Beta",
   "apk": "https://github.com/petakabut-ui/sigap-maps-update/raw/main/SIGAP-Maps.apk",
   "catatan": [
-    "Mode gelap: Menu → Tampilan",
-    "Ukur: pilih Panjang atau Luas (poligon)",
-    "Atur warna, model garis, ketebalan, dan isi poligon lewat tombol Gaya",
-    "Titik boleh disimpan tanpa nama",
-    "Pembaruan dicek setiap aplikasi dibuka dan tampil di beranda"
+    "Tombol Beli Pro langsung dari aplikasi (Menu → Lisensi)",
+    "Kode perangkat otomatis tersalin saat membeli",
+    "Pengingat perpanjangan lisensi di beranda"
   ],
   "wajib": false,
-  "minVersionCode": 0
+  "minVersionCode": 0,
+  "beli": {
+    "url": "https://lynk.id/sigapmaps/5gev89m14wxg",
+    "harga": "Rp50.000/tahun",
+    "catatan": "Harga perkenalan"
+  }
 }
