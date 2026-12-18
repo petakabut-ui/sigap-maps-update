@@ -1,17 +1,21 @@
 {
-  "versionCode": 11,
-  "versionName": "0.8 Beta",
+  "versionCode": 12,
+  "versionName": "0.9 Beta",
   "apk": "https://github.com/petakabut-ui/sigap-maps-update/raw/main/SIGAP-Maps.apk",
   "catatan": [
-    "Tombol Beli Pro langsung dari aplikasi (Menu → Lisensi)",
-    "Kode perangkat otomatis tersalin saat membeli",
-    "Pengingat perpanjangan lisensi di beranda"
+    "Uji coba Pro 5 hari gratis: semua fitur terbuka",
+    "Setelah masa coba habis, peta dan posisi tetap bisa dilihat",
+    "Data tetap aman dan langsung bisa dipakai lagi setelah beli Pro"
   ],
   "wajib": false,
-  "minVersionCode": 0,
+  "minVersionCode": 12,
   "beli": {
     "url": "https://lynk.id/sigapmaps/5gev89m14wxg",
     "harga": "Rp50.000/tahun",
     "catatan": "Harga perkenalan"
+  },
+  "ujiCoba": {
+    "url": "https://script.google.com/macros/s/AKfycbyk44QirfZeMEtYymNtuMo2SOCFgzpXitGNUP4lmhLwM-XYAAKNPPym4IPnVr0_9OW5/exec",
+    "hari": 5
   }
 }
